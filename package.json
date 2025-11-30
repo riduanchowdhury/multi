@@ -1,0 +1,13 @@
+{
+  "name": "multi-vendor-marketplace-frontend",
+  "version": "1.0.0",
+  "description": "Multi-vendor eCommerce marketplace frontend",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8080 -c-1",
+    "build": "echo 'Production build - minify and optimize assets'"
+  },
+  "keywords": ["marketplace", "ecommerce", "frontend"],
+  "author": "Ridowan",
+  "license": "MIT"
+}
